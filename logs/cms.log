@@ -1,0 +1,69 @@
+2026-06-02 10:46:30 | DEBUG    | db_connection             | Database connection established.
+2026-06-02 10:46:31 | DEBUG    | db_connection             | Database connection established.
+2026-06-02 10:46:31 | INFO     | station_head_dao          | Station head 'admin' seeded.
+2026-06-02 10:46:31 | INFO     | main                      | Default station head 'admin' seeded.
+2026-06-02 10:46:54 | DEBUG    | db_connection             | Database connection established.
+2026-06-02 10:46:54 | WARNING  | auth_service              | Failed station head login attempt for username='admin'
+2026-06-02 10:47:03 | DEBUG    | db_connection             | Database connection established.
+2026-06-02 10:47:04 | INFO     | auth_service              | Station Head 'admin' logged in successfully.
+2026-06-02 10:49:03 | INFO     | main                      | Station Head 'admin' logged out.
+2026-06-03 09:49:50 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 09:50:50 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 09:50:50 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 09:50:50 | INFO     | user_dao                  | User created with ID=1, email='jeelani@gmail.com'
+2026-06-03 09:50:50 | INFO     | user_service              | New user registered: ID=1, email='jeelani@gmail.com'
+2026-06-03 09:50:50 | INFO     | main                      | User registered successfully. ID=1
+2026-06-03 10:08:20 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:08:21 | INFO     | auth_service              | User 'jeelani@gmail.com' logged in successfully.
+2026-06-03 10:08:58 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:08:58 | INFO     | incident_dao              | Incident created ID=1, title='Mobile Theft', user_id=1
+2026-06-03 10:08:58 | INFO     | incident_service          | Incident created: ID=1, title='Mobile Theft', user_id=1
+2026-06-03 10:08:58 | INFO     | main                      | Incident ID=1 created by user ID=1.
+2026-06-03 10:09:04 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:09:15 | INFO     | main                      | User 'jeelani@gmail.com' logged out.
+2026-06-03 10:09:30 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:09:31 | INFO     | auth_service              | Station Head 'admin' logged in successfully.
+2026-06-03 10:10:09 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:10:10 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:10:10 | INFO     | officer_dao               | Officer created with ID=1, username='Officer1'
+2026-06-03 10:10:10 | INFO     | officer_service           | Officer added: ID=1, username='Officer1'
+2026-06-03 10:10:18 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:10:27 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:10:27 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:10:35 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:10:35 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:10:35 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:10:35 | INFO     | incident_dao              | Incident ID=1 assigned to Officer ID=1, status -> ACTIVE
+2026-06-03 10:10:35 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:10:35 | DEBUG    | officer_dao               | Officer ID=1 active_cases set to 1
+2026-06-03 10:10:35 | INFO     | incident_service          | Incident ID=1 assigned to Officer ID=1 (active_cases → 1).
+2026-06-03 10:14:05 | INFO     | main                      | Station Head 'admin' logged out.
+2026-06-03 10:14:25 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:14:25 | WARNING  | auth_service              | Failed officer login attempt for username='officer1@gmail.com'
+2026-06-03 10:16:13 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:16:13 | INFO     | auth_service              | Officer 'Officer1' logged in successfully.
+2026-06-03 10:16:20 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:16:30 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:16:46 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:16:59 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:17:04 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:17:04 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:17:04 | INFO     | incident_dao              | Incident ID=1 status updated to 'CLOSED'
+2026-06-03 10:17:04 | INFO     | incident_service          | Incident ID=1 closed by Officer ID=1.
+2026-06-03 10:17:04 | INFO     | main                      | Incident ID=1 closed by Officer ID=1.
+2026-06-03 10:17:07 | INFO     | main                      | Officer 'Officer1' logged out.
+2026-06-03 10:17:20 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:17:20 | WARNING  | auth_service              | Failed station head login attempt for username='admin'
+2026-06-03 10:17:31 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:17:31 | INFO     | auth_service              | Station Head 'admin' logged in successfully.
+2026-06-03 10:17:37 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:17:45 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:17:45 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:17:45 | INFO     | incident_dao              | Incident ID=1 status updated to 'VERIFIED'
+2026-06-03 10:17:45 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:17:45 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:17:45 | DEBUG    | officer_dao               | Officer ID=1 active_cases set to 0
+2026-06-03 10:17:45 | INFO     | incident_service          | Officer ID=1 active_cases decremented to 0 after verification.
+2026-06-03 10:17:45 | INFO     | incident_service          | Incident ID=1 verified by Station Head.
+2026-06-03 10:17:55 | DEBUG    | db_connection             | Database connection established.
+2026-06-03 10:18:15 | INFO     | main                      | Station Head 'admin' logged out.
